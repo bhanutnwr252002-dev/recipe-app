@@ -1,0 +1,66 @@
+.card{
+  width:300px;
+  height:420px;
+  perspective:1000px;
+  margin:20px;
+}
+
+.inner{
+  position:relative;
+  width:100%;
+  height:100%;
+  transition:transform .6s;
+  transform-style:preserve-3d;
+}
+
+.flipped{
+  transform:rotateY(180deg);
+}
+
+.front,.back{
+  position:absolute;
+  width:100%;
+  height:100%;
+  backface-visibility:hidden;
+  border-radius:16px;
+  background:white;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+  padding:16px;
+}
+
+.front{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;   
+  align-items:flex-start;   
+}
+
+.back{
+  transform:rotateY(180deg);
+  overflow:auto;
+  font-size:14px;
+}
+
+.image{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  margin:12px 0;
+  align-self: center;
+}
+
+.front h2{
+  font-size:22px;
+  margin:0;
+}
+
+.cal{
+  background:#ffe3e3;
+  color:#ff4b4b;
+  padding:6px 16px;
+  border-radius:20px;
+  font-weight:600;
+  font-size:14px;
+  align-self: center;
+}

@@ -1,0 +1,81 @@
+.App {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  margin: 40px 0 25px;
+}
+
+.search-form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.search-bar {
+  width: 420px;
+  padding: 14px 20px;
+  border-radius: 40px 0 0 40px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: white;
+}
+
+.search-bar::placeholder {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.search-bar:focus {
+  box-shadow: 0 0 0 2px rgba(255,107,107,.3);
+}
+
+.search-button {
+  padding: 14px 26px;
+  border-radius: 0 40px 40px 0;
+  border: none;
+  background: #ff6b6b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.search-button:hover {
+  background: #ff4b4b;
+}
+
+.recipes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  .recipes {
+    grid-template-columns: 1fr;
+  }
+
+  .search-bar {
+    width: 70%;
+  }
+}
+.no-results {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: white;
+  margin-top: 100px;
+  width: 100%;
+}

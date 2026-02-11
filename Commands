@@ -1,0 +1,8 @@
+For app
+cd recipe-app-main 
+npm install
+npm run dev
+
+For server
+cd recipe-app-main
+node server/server.cjs
